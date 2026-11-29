@@ -1,0 +1,44 @@
+activity_id,date,activity_type,duration_minutes,distance_km,steps,calories,notes,is_sample
+SMP-001,2026-10-20,Walking,40,3.2,4500,175,Sample: Morning campus walk,True
+SMP-002,2026-10-21,Running,30,4.8,5600,320,Sample: Evening track run,True
+SMP-003,2026-10-22,Yoga,45,0,0,140,Sample: Morning flexibility session,True
+SMP-004,2026-10-23,Walking,55,4.5,6300,240,Sample: Park loop walk,True
+SMP-005,2026-10-24,Cycling,50,14.2,0,410,Sample: Lake road cycling,True
+SMP-006,2026-10-25,Gym,60,0,1200,360,Sample: Upper body strength training,True
+SMP-007,2026-10-26,Walking,35,2.8,3900,150,Sample: Evening brisk walk,True
+SMP-008,2026-10-27,Running,25,3.9,4700,275,Sample: Interval jog,True
+SMP-009,2026-10-28,Other,30,0,2100,180,Sample: Badminton practice,True
+SMP-010,2026-10-29,Walking,65,5.4,7800,295,Sample: Long riverside walk,True
+SMP-011,2026-10-30,Cycling,40,11.5,0,330,Sample: Stationary bike workout,True
+SMP-012,2026-10-31,Yoga,30,0,0,95,Sample: Evening relaxation yoga,True
+SMP-013,2026-11-01,Walking,50,4.1,5900,220,Sample: Sunday morning walk,True
+SMP-014,2026-11-02,Gym,55,0,1400,340,Sample: Core and cardio session,True
+SMP-015,2026-11-03,Walking,45,3.7,5200,195,Sample: Post-dinner stroll,True
+SMP-016,2026-11-04,Running,35,5.5,6500,380,Sample: 5K tempo run,True
+SMP-017,2026-11-05,Other,45,0,3400,260,Sample: Basketball drills,True
+SMP-018,2026-11-06,Walking,70,5.8,8400,315,Sample: Weekend trail walk,True
+SMP-019,2026-11-07,Cycling,60,18.0,0,490,Sample: Highway endurance ride,True
+SMP-020,2026-11-08,Yoga,40,0,0,125,Sample: Guided breathing and poses,True
+SMP-021,2026-11-09,Walking,30,2.4,3400,130,Sample: Short afternoon walk,True
+SMP-022,2026-11-10,Gym,50,0,1100,310,Sample: Leg day workout,True
+SMP-023,2026-11-11,Running,40,6.2,7400,430,Sample: Steady pace run,True
+SMP-024,2026-11-12,Walking,60,4.9,7100,265,Sample: Botanical garden walk,True
+SMP-025,2026-11-13,Other,20,0,1500,110,Sample: Skipping rope warm-up,True
+SMP-026,2026-11-14,Cycling,45,12.8,0,365,Sample: Park cycling loop,True
+SMP-027,2026-11-15,Walking,75,6.3,9200,340,Sample: Sunday long walk,True
+SMP-028,2026-11-16,Yoga,1,0,0,5,Sample: Boundary test minimum 1-min stretch,True
+SMP-029,2026-11-17,Running,32,5.0,6100,350,Sample: Morning 5K run,True
+SMP-030,2026-11-18,Walking,50,4.0,5800,215,Sample: Campus round walk,True
+SMP-031,2026-11-19,Gym,65,0,1600,395,Sample: Full body circuit,True
+SMP-032,2026-11-20,Walking,42,3.4,4900,185,Sample: Midday brisk walk,True
+SMP-033,2026-11-21,Cycling,55,16.4,0,450,Sample: Morning hill ride,True
+SMP-034,2026-11-22,Walking,80,6.8,9800,370,Sample: Weekend sunrise walk,True
+SMP-035,2026-11-22,Yoga,35,0,0,110,Sample: Evening recovery stretch,True
+SMP-036,2026-11-23,Walking,48,3.9,5500,210,Sample: Morning brisk walk,True
+SMP-037,2026-11-23,Gym,45,0,900,285,Sample: Strength and mobility,True
+SMP-038,2026-11-23,Other,15,0,800,0,Sample: Boundary test zero calories stretch,True
+SMP-BAD1,2026-11-23,Walking,-20,2.0,2500,100,Invalid test: negative duration,True
+SMP-BAD2,2026-11-23,Running,30,4.0,4500,abc,Invalid test: letters in calories,True
+SMP-BAD3,2026-02-30,Cycling,40,10.0,0,250,Invalid test: nonexistent calendar date,True
+SMP-BAD4,2026-11-23,,25,1.5,2000,120,Invalid test: blank activity type,True
+SMP-BAD5,2026-11-23,Walking,0,1.0,1200,80,Invalid test: zero duration,True

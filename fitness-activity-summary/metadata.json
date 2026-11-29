@@ -1,0 +1,6 @@
+{
+  "name": "Fitness Activity Summary",
+  "description": "Offline Python desktop application (Tkinter, Matplotlib, CSV, JSON) for recording, searching, analyzing, and visualizing walking and exercise activities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

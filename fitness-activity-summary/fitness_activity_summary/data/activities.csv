@@ -1,0 +1,36 @@
+activity_id,date,activity_type,duration_minutes,distance_km,steps,calories,notes,is_sample
+SMP-001,2026-10-20,Walking,40.0,3.2,4500,175.0,Sample: Morning campus walk,True
+SMP-002,2026-10-21,Running,30.0,4.8,5600,320.0,Sample: Evening track run,True
+SMP-003,2026-10-22,Yoga,45.0,0.0,0,140.0,Sample: Morning flexibility session,True
+SMP-004,2026-10-23,Walking,55.0,4.5,6300,240.0,Sample: Park loop walk,True
+SMP-005,2026-10-24,Cycling,50.0,14.2,0,410.0,Sample: Lake road cycling,True
+SMP-006,2026-10-25,Gym,60.0,0.0,1200,360.0,Sample: Upper body strength training,True
+SMP-007,2026-10-26,Walking,35.0,2.8,3900,150.0,Sample: Evening brisk walk,True
+SMP-008,2026-10-27,Running,25.0,3.9,4700,275.0,Sample: Interval jog,True
+SMP-009,2026-10-28,Other,30.0,0.0,2100,180.0,Sample: Badminton practice,True
+SMP-010,2026-10-29,Walking,65.0,5.4,7800,295.0,Sample: Long riverside walk,True
+SMP-011,2026-10-30,Cycling,40.0,11.5,0,330.0,Sample: Stationary bike workout,True
+SMP-012,2026-10-31,Yoga,30.0,0.0,0,95.0,Sample: Evening relaxation yoga,True
+SMP-013,2026-11-01,Walking,50.0,4.1,5900,220.0,Sample: Sunday morning walk,True
+SMP-014,2026-11-02,Gym,55.0,0.0,1400,340.0,Sample: Core and cardio session,True
+SMP-015,2026-11-03,Walking,45.0,3.7,5200,195.0,Sample: Post-dinner stroll,True
+SMP-016,2026-11-04,Running,35.0,5.5,6500,380.0,Sample: 5K tempo run,True
+SMP-017,2026-11-05,Other,45.0,0.0,3400,260.0,Sample: Basketball drills,True
+SMP-018,2026-11-06,Walking,70.0,5.8,8400,315.0,Sample: Weekend trail walk,True
+SMP-019,2026-11-07,Cycling,60.0,18.0,0,490.0,Sample: Highway endurance ride,True
+SMP-020,2026-11-08,Yoga,40.0,0.0,0,125.0,Sample: Guided breathing and poses,True
+SMP-021,2026-11-09,Walking,30.0,2.4,3400,130.0,Sample: Short afternoon walk,True
+SMP-022,2026-11-10,Gym,50.0,0.0,1100,310.0,Sample: Leg day workout,True
+SMP-023,2026-11-11,Running,40.0,6.2,7400,430.0,Sample: Steady pace run,True
+SMP-024,2026-11-12,Walking,60.0,4.9,7100,265.0,Sample: Botanical garden walk,True
+SMP-025,2026-11-13,Other,20.0,0.0,1500,110.0,Sample: Skipping rope warm-up,True
+SMP-026,2026-11-14,Cycling,45.0,12.8,0,365.0,Sample: Park cycling loop,True
+SMP-027,2026-11-15,Walking,75.0,6.3,9200,340.0,Sample: Sunday long walk,True
+SMP-028,2026-11-16,Yoga,1.0,0.0,0,5.0,Sample: Boundary test minimum 1-min stretch,True
+SMP-029,2026-11-17,Running,32.0,5.0,6100,350.0,Sample: Morning 5K run,True
+SMP-030,2026-11-18,Walking,50.0,4.0,5800,215.0,Sample: Campus round walk,True
+SMP-032,2026-11-20,Walking,42.0,3.4,4900,185.0,Sample: Midday brisk walk,True
+SMP-033,2026-11-21,Cycling,55.0,16.4,0,450.0,Sample: Morning hill ride,True
+SMP-034,2026-11-22,Walking,80.0,6.8,9800,370.0,Sample: Weekend sunrise walk,True
+SMP-035,2026-11-22,Yoga,35.0,0.0,0,110.0,Sample: Evening recovery stretch,True
+ACT-001,2026-11-26,Running,5.0,2000.0,6,45678.0,,False
